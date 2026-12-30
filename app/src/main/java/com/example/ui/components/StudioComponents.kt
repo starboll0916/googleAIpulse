@@ -502,7 +502,7 @@ fun LeadStoryCard(
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     Text(
-                        text = "${article.author} · ${article.estimatedReadMinutes} ${strings.readerMinutesSuffix}",
+                        text = article.author,
                         style = MaterialTheme.typography.labelSmall,
                         color = colorScheme.onSurfaceVariant,
                         maxLines = 1,
@@ -632,7 +632,7 @@ fun FeedArticleCard(
                     Spacer(modifier = Modifier.width(8.dp))
                 }
                 Text(
-                    text = "${article.estimatedReadMinutes} ${strings.readerMinutesSuffix}",
+                    text = article.author,
                     style = MaterialTheme.typography.labelSmall,
                     color = colorScheme.onSurfaceVariant,
                     maxLines = 1,

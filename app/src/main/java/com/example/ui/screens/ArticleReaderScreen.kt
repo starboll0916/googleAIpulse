@@ -194,11 +194,6 @@ fun ArticleReaderScreen(
                     style = MaterialTheme.typography.labelMedium,
                     color = colorScheme.onSurfaceVariant
                 )
-                Text(
-                    text = "· ${article.estimatedReadMinutes} ${strings.readerMinutesSuffix}",
-                    style = MaterialTheme.typography.labelSmall,
-                    color = colorScheme.onSurfaceVariant
-                )
             }
 
             // Headline
