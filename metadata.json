@@ -1,0 +1,6 @@
+{
+  "name": "Google AI Pulse",
+  "description": "Bilingual English/Korean tech news reader for official Google AI, Google Research, and DeepMind RSS feeds with Gemini translation and Studio Briefs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
